@@ -1,0 +1,310 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DA819AA9923F1872F758A68F /* MacodoroApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E0A5E244B4CDA254ECF9FE /* MacodoroApp.swift */; };
+		E359F8BEEA29B55A2156B085 /* Phase.swift in Sources */ = {isa = PBXBuildFile; fileRef = D354179C412F504E1317C190 /* Phase.swift */; };
+		F948A9C26F6C37FCD73ADAE0 /* PomodoroTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59579355FAD1FA765C68631B /* PomodoroTimer.swift */; };
+		6323D86FB6A446D8047EB9A7 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98D33B3931CD92729A7ED792 /* NotificationManager.swift */; };
+		A10A403D2909A5CF0AFE9CB7 /* ProgressRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11AF7706621ECC22601395A /* ProgressRing.swift */; };
+		F5F39BE72D592A3B76D799E8 /* SessionDots.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9698E1700B32CAFA9890EB3 /* SessionDots.swift */; };
+		B5119DC4C0DE4DEC908DA5B0 /* ControlButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8A9D2C8591E908329EE12A3 /* ControlButtons.swift */; };
+		EE38B2223AEA9E06EF94C94D /* PomodoroPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFD20799954AF96A3CEA6E5A /* PomodoroPanel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B60D4C056A82C2EE7673989E /* macodoro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = macodoro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		66E0A5E244B4CDA254ECF9FE /* MacodoroApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacodoroApp.swift; sourceTree = "<group>"; };
+		D354179C412F504E1317C190 /* Phase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Phase.swift; sourceTree = "<group>"; };
+		59579355FAD1FA765C68631B /* PomodoroTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroTimer.swift; sourceTree = "<group>"; };
+		98D33B3931CD92729A7ED792 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		F11AF7706621ECC22601395A /* ProgressRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRing.swift; sourceTree = "<group>"; };
+		C9698E1700B32CAFA9890EB3 /* SessionDots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionDots.swift; sourceTree = "<group>"; };
+		D8A9D2C8591E908329EE12A3 /* ControlButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlButtons.swift; sourceTree = "<group>"; };
+		AFD20799954AF96A3CEA6E5A /* PomodoroPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroPanel.swift; sourceTree = "<group>"; };
+		D667FC5EB463E0E97C3C9A94 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		14C62F692D3DB7B6138DD7EE /* Pomodoro.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Pomodoro.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E27A8B511BDBEE8B390A9FE0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C7C2A8CB7152D98112806839 = {
+			isa = PBXGroup;
+			children = (
+				55EBADFFEC53BCD2CDEE01F6 /* Pomodoro */,
+				0F106D1F55F990FE24C8BBC9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0F106D1F55F990FE24C8BBC9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B60D4C056A82C2EE7673989E /* macodoro.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		55EBADFFEC53BCD2CDEE01F6 /* Pomodoro */ = {
+			isa = PBXGroup;
+			children = (
+				66E0A5E244B4CDA254ECF9FE /* MacodoroApp.swift */,
+				761A05566222FD8253A09799 /* Models */,
+				551BF09A3A63ADAC338E7E98 /* Views */,
+				735E22BC95DB8C077D706C9F /* Resources */,
+			);
+			path = Pomodoro;
+			sourceTree = "<group>";
+		};
+		761A05566222FD8253A09799 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D354179C412F504E1317C190 /* Phase.swift */,
+				59579355FAD1FA765C68631B /* PomodoroTimer.swift */,
+				98D33B3931CD92729A7ED792 /* NotificationManager.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		551BF09A3A63ADAC338E7E98 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F11AF7706621ECC22601395A /* ProgressRing.swift */,
+				C9698E1700B32CAFA9890EB3 /* SessionDots.swift */,
+				D8A9D2C8591E908329EE12A3 /* ControlButtons.swift */,
+				AFD20799954AF96A3CEA6E5A /* PomodoroPanel.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		735E22BC95DB8C077D706C9F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D667FC5EB463E0E97C3C9A94 /* Info.plist */,
+				14C62F692D3DB7B6138DD7EE /* Pomodoro.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2D21BC731B8A6162AA7EC90D /* macodoro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 92167276DD5787033E40A1A6 /* Build configuration list for PBXNativeTarget "macodoro" */;
+			buildPhases = (
+				C9AF3847CA91676793F57652 /* Sources */,
+				E27A8B511BDBEE8B390A9FE0 /* Frameworks */,
+				A395F159A2A7C89B2E6FB027 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = macodoro;
+			productName = macodoro;
+			productReference = B60D4C056A82C2EE7673989E /* macodoro.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DD1904080000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					2D21BC731B8A6162AA7EC90D = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 1289C4FF3600000000000002 /* Build configuration list for PBXProject "Pomodoro" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C7C2A8CB7152D98112806839;
+			productRefGroup = 0F106D1F55F990FE24C8BBC9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2D21BC731B8A6162AA7EC90D /* macodoro */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A395F159A2A7C89B2E6FB027 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C9AF3847CA91676793F57652 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E359F8BEEA29B55A2156B085 /* Phase.swift in Sources */,
+				F948A9C26F6C37FCD73ADAE0 /* PomodoroTimer.swift in Sources */,
+				6323D86FB6A446D8047EB9A7 /* NotificationManager.swift in Sources */,
+				DA819AA9923F1872F758A68F /* MacodoroApp.swift in Sources */,
+				A10A403D2909A5CF0AFE9CB7 /* ProgressRing.swift in Sources */,
+				F5F39BE72D592A3B76D799E8 /* SessionDots.swift in Sources */,
+				B5119DC4C0DE4DEC908DA5B0 /* ControlButtons.swift in Sources */,
+				EE38B2223AEA9E06EF94C94D /* PomodoroPanel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2D21BC731B8A6162AA7EC001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2D21BC731B8A6162AA7EC002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		92167276DD5787033E40A101 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Pomodoro/Resources/Pomodoro.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Pomodoro/Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xevrion.macodoro;
+				PRODUCT_NAME = macodoro;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		92167276DD5787033E40A102 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Pomodoro/Resources/Pomodoro.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Pomodoro/Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.xevrion.macodoro;
+				PRODUCT_NAME = macodoro;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1289C4FF3600000000000002 /* Build configuration list for PBXProject "Pomodoro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2D21BC731B8A6162AA7EC001 /* Debug */,
+				2D21BC731B8A6162AA7EC002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		92167276DD5787033E40A1A6 /* Build configuration list for PBXNativeTarget "macodoro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				92167276DD5787033E40A101 /* Debug */,
+				92167276DD5787033E40A102 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DD1904080000000000000001 /* Project object */;
+}
